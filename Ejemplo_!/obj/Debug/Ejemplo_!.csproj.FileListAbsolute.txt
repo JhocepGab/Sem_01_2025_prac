@@ -1,0 +1,7 @@
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\obj\Debug\Ejemplo_!.csproj.AssemblyReference.cache
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\obj\Debug\Ejemplo_!.csproj.CoreCompileInputs.cache
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\bin\Debug\Ejemplo_!.exe.config
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\bin\Debug\Ejemplo_!.exe
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\bin\Debug\Ejemplo_!.pdb
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\obj\Debug\Ejemplo_!.exe
+C:\Users\UCC20432\source\repos\Ejemplo_!\Ejemplo_!\obj\Debug\Ejemplo_!.pdb
